@@ -2,9 +2,9 @@
 
 ## 目录
 * 代码构成
-* [CLI指南](./CLI.md)
+* [[CLI指南|CLI]]
 * UWP安装
 * iOS说明
-* [Mac使用](./Mac.md)
+* [[Mac使用|Mac]]
 * 使用最新编译的版本
-* [Q&A](./Q&A.md)
+* [[Q&A|Q&A]]
