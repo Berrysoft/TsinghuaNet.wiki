@@ -31,8 +31,6 @@
 
 ### TsinghuaNet.XF.UWP
 在保证了跨平台的情况下，仍然保留了后台刷新磁贴（可惜的是它好像要被砍了）和后台自动登录的功能，在各个平台是最方便的。
-
-唯一可惜的是图表暂时没有实现，也许以后会添上的。
 ### TsinghuaNet.XF.Android
 尝试添加一个Widget，但是失败了。Help wanted!
 ### TsinghuaNet.XF.iOS
