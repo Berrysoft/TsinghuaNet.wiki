@@ -1,5 +1,5 @@
 ## 第一次安装
-右键`Add-AppDevPackage.ps1`使用PowerShell运行，等待安装完成。
+右键`install.ps1`使用PowerShell运行，等待安装完成。
 ## 之后安装
 打开`TsinghuaNet.XF.UWP_*.appxbundle`文件并安装。
 

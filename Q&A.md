@@ -5,13 +5,16 @@
 * 针对不同的网络类型给出建议。
 * 查看本月流量明细。
 * GitHub开源界第一个支持Tsinghua-IPv4与Tsinghua-IPv6无线网。
+* 维护通过Tsinghua-Secure链接的账号，防止被蹭网。
 * 在网络状态改变时会自动判断并连接。（XF）
 * 后台刷新流量，更新磁贴。（UWP）
 ## 如何确保我的信息安全？
 * 用户名和密码使用[Xamarin.Essentials 安全存储](https://docs.microsoft.com/zh-cn/xamarin/essentials/secure-storage)管理。（XF）
 * 其他涉及隐私的信息，如在线用户、上网明细，即时从相应网站获得，不存储。
-* 登录时使用了相应的加密算法。
+* 登录时使用了相应的加密算法（Net: MD5, Auth: XXTEA**）。
 * 所有代码开源，欢迎审核。
+
+** 实际上是一个错误的XXTEA算法，我称之为AuthTEA。
 ## 我该如何从源代码编译这个程序？
 ### Windows
 使用Visual Studio 2019打开解决方案，会自动提示安装大部分需要的组件。
