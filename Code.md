@@ -1,6 +1,9 @@
 ## TsinghuaNet
 这个项目提供联网的基本功能，以及GUI项目共同用到的Model和View Model。GUI项目只需要实现View，代码大大简化。
 
+## TsinghuaNet.Native
+给这个库提供了C语言接口，目前支持编译到Windows和Linux。同时提供了C与C++封装的头文件。
+
 ## TsinghuaNet.CLI
 命令行程序。
 
