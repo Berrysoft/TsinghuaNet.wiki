@@ -20,9 +20,8 @@
 使用Visual Studio 2019打开解决方案，会自动提示安装大部分需要的组件。
 
 还需要的组件：
-* .NET Core 3.0 SDK
+* .NET Core 3.1 SDK
 * .NET Framework 4.8 SDK
-* Mono x64（Eto.Mac）
 ### Mac
 安装Visual Studio for Mac，并选择安装Xamarin.iOS组件。
 ## 这个程序能卸载干净吗？

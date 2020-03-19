@@ -1,5 +1,5 @@
 ## 平台支持
-Android版本支持两个平台：ARM(v7)与ARM64(v8)。如果不清楚自己属于哪个版本，可以选择二者均包含的apk安装。
+Android版本只支持ARM64(v8)，如果有ARM(v7)需要可以自己编译。
 
 ## 商店下载
-目前在[华为应用市场](https://appstore.huawei.com/app/C100973437)上架。
+目前在[华为应用市场](https://appstore.huawei.com/app/C100973437)上架。并不是最新的版本，因为老版本总是不能直接升级到新版本（总是换SDK）。

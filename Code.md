@@ -15,11 +15,12 @@
 我曾经使用Avalonia构建桌面平台程序，但是这个框架的控件是自行绘制的，一方面bug相对较多，另一方面不够native。于是选择了Eto.Forms。
 
 ### TsinghuaNet.Eto.WPF
-发布了 .NET Framework 4.8与 .NET Core 3.0 (FDE & SCE)三个版本，是考虑到有人不喜欢安装多余的软件（即使是runtime）。推荐使用 .NET Core版本的，因为毕竟相关的优化更多。
+发布了 .NET Framework 4.8与 .NET Core 3.1 两个版本。推荐使用 .NET Core版本的，因为毕竟相关的优化更多。
 ### TsinghuaNet.Eto.Gtk
-FDE和SCE版本，SCE的比较大。
+这个版本已经可以在Windows上运行了，但是还是推荐WPF。
 ### TsinghuaNet.Eto.Mac
-目前是运行在Mono上的 .NET Framework 4.8。考虑到 Eto.Platform.Mac64 即将移植到 .NET Core，未来也是要使用 .NET Core的。
+<del>目前是运行在Mono上的 .NET Framework 4.8。考虑到 Eto.Platform.Mac64 即将移植到 .NET Core，未来也是要使用 .NET Core的。</del>
+已经迁移到了 .NET Core上。
 
 不需要担心MonoMac，这里用的是Eto.Forms开发者维护的64位版本。
 
