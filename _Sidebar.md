@@ -1,7 +1,5 @@
 * [[代码构成|Code]]
 * [[连接方式|NetState]]
-* [[CLI指南|CLI]]
-* [[Mac使用|Mac]]
 * [[UWP安装|UWP]]
 * [[Android下载|Android]]
 * [[iOS说明|iOS]]
